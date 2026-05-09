@@ -1,0 +1,13 @@
+# Folder library Python
+venv/
+env/
+__pycache__/
+
+# Folder library Node.js
+node_modules/
+.next/
+
+# Database lokal & Env
+db.sqlite3
+.env
+.env.local
